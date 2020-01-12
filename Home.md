@@ -7,6 +7,6 @@ Add a resource either to the wiki directly or to the repo and link from the wiki
 ## Overview
 
 * Computer Science
-   * Scripting
+   * [Scripting](https://github.com/beiko-lab/training_resources/wiki/Scripting)
 
 * Biology
