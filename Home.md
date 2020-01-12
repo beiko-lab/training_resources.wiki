@@ -1,0 +1,12 @@
+# Bioinformatics Training Resources
+
+Welcome to the bioinformatics training resources wiki! 
+
+Add a resource either to the wiki directly or to the repo and link from the wiki. 
+
+## Overview
+
+* Computer Science
+   * Scripting
+
+* Biology
