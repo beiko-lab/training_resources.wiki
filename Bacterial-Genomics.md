@@ -1,0 +1,1 @@
+Ryan Wick has provided a great dense guide to bacterial genome assembly in a "choose your own adventure" format: [here](https://github.com/rrwick/Trycycler/wiki/Guide-to-bacterial-genome-assembly)
