@@ -8,6 +8,8 @@ Add a resource either to the wiki directly or to the repo and link from the wiki
 
 * Computer Science
    * [Scripting](https://github.com/beiko-lab/training_resources/wiki/Scripting)
+       * Bash
+       * AWK
 
 * Biology
 
