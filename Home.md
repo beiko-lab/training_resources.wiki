@@ -11,6 +11,7 @@ Add a resource either to the wiki directly or to the repo and link from the wiki
        * Bash
        * AWK
    * [Regular Expressions](https://github.com/beiko-lab/training_resources/wiki/Regular-Expressions)
+   * [Getting data from sequencing databases](https://github.com/beiko-lab/training_resources/wiki/Getting-data-from-INSDC-databases-like-NCBI)
 
 * Biology
 
