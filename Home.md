@@ -8,8 +8,8 @@ Add a resource either to the wiki directly or to the repo and link from the wiki
 
 * Computer Science
    * [Scripting](https://github.com/beiko-lab/training_resources/wiki/Scripting)
-       * Bash
-       * AWK
+       * [Bash](https://github.com/beiko-lab/training_resources/wiki/Scripting#bash)
+       * [AWK](https://github.com/beiko-lab/training_resources/wiki/Scripting#awk)
    * [Regular Expressions](https://github.com/beiko-lab/training_resources/wiki/Regular-Expressions)
    * [Getting data from sequencing databases](https://github.com/beiko-lab/training_resources/wiki/Getting-data-from-INSDC-databases-like-NCBI)
 
