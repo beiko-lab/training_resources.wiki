@@ -11,6 +11,7 @@ Add a resource either to the wiki directly or to the repo and link from the wiki
        * [Bash](https://github.com/beiko-lab/training_resources/wiki/Scripting#bash)
        * [AWK](https://github.com/beiko-lab/training_resources/wiki/Scripting#awk)
    * [Regular Expressions](https://github.com/beiko-lab/training_resources/wiki/Regular-Expressions)
+   * [Writing Tools](https://github.com/beiko-lab/training_resources/wiki/Writing-Tools)
    * [Getting data from sequencing databases](https://github.com/beiko-lab/training_resources/wiki/Getting-data-from-INSDC-databases-like-NCBI)
 
 * Biology
