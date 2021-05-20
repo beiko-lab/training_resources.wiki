@@ -17,7 +17,7 @@ Generally:
 
 ## Technical Tips 
 
-- For posters and graphics I strongly recommend using a SVG based system e.g., [inkscape](https://inkscape.org/) although for paid tools adobe illustrator/indesign are most polished professional level tools.  Powerpoint or equivalent (libreoffice/keynote/slides) are also used heavily in the life sciences for poster and infographic creation but if you have time to get over the learning curve I do recommend a more dedicated tool. LaTeX templates can also be used ideally via overleaf or similar and tikz in LaTeX is a powerful if tricky way to create flowcharts/graphics.
+- For posters and graphics I strongly recommend using a SVG based system e.g., [inkscape](https://inkscape.org/) although for paid tools adobe illustrator/indesign are most polished professional level tools.  Powerpoint or equivalent (libreoffice/keynote/slides) are also used heavily in the life sciences for poster and infographic creation but if you have time to get over the learning curve I do recommend a more dedicated tool. LaTeX templates can also be used ideally via overleaf or similar and tikz in LaTeX is a powerful, if less user-friendly, way to create flowcharts/graphics programmatically.
 
 - For infographics you can find [CC-0](https://creativecommons.org/share-your-work/public-domain/cc0/) (free to use without attribution - buts it is always nice if you can!) SVG icons etc available at [svgrepo](https://www.svgrepo.com/) there are also paid services like [infographia](https://infograpia.com/).  While far less nice I also keep a [repo of explanatory figures](https://github.com/fmaguire/vector_figures/) I've made that can be used as starting points for folks.
 
