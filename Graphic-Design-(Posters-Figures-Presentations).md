@@ -4,7 +4,7 @@ When it comes to designing posters, figures, presentations, or any other visual 
 
 Generally:
 
-- 3 laws of effective visual communication: have a clear purpose, show the data clearly, and make the message obvious.  Applies 
+- 3 laws of effective visual communication: have a clear purpose, show the data clearly, and make the message obvious.  
 
 - Focus on minimising text and simplifying graphics to distill the core message.
 
