@@ -19,3 +19,5 @@ Add a resource either to the wiki directly or to the repo and link from the wiki
 * [Reproducible Science](https://github.com/beiko-lab/training_resources/wiki/Reproducible-Research)
     * Notebooks
     * Workflow Languages
+
+* [Graphic Design](https://github.com/beiko-lab/training_resources/wiki/Graphic-Design-(Posters-Figures-Presentations)) for posters/talks/graphs/explanatory graphics 
