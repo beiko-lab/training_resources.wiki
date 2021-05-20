@@ -41,7 +41,7 @@ There are a lot of guides/blogs/youtube videos out there for most things in inks
 
 - Check the overview of the interface [explained in the documentation](https://inkscape-manuals.readthedocs.io/en/latest/interface.html?highlight=canvas#the-user-interface)
 
-- Set the canvas size to the appropriate size for you use e.g., the poster dimensions using `file -> document properties`
+- Set the canvas size to the [appropriate size](https://inkscape-manuals.readthedocs.io/en/latest/managing-workspace.html) for you use e.g., the poster dimensions using `file -> document properties`
 
 - [Align and Distribute Menu](https://inkscape-manuals.readthedocs.io/en/latest/align-and-distribute.html) is your friend for making things look neat.
 
