@@ -1,6 +1,6 @@
 # Graphic Design
 
-When it comes to designing posters, figures, presentations, or any other visual communication piece there are some great simple [guidelines](https://graphicsprinciples.github.io/) out there.  I
+When it comes to designing posters, figures, presentations, or any other visual communication piece there are some great simple [guidelines](https://graphicsprinciples.github.io/) out there. 
 
 Generally:
 
