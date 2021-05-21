@@ -1,0 +1,27 @@
+# Antimicrobial Resistance Genes
+
+What is an AMR gene in an ecological sense? [This review paper](https://doi.org/10.1038/nrmicro3399) is a good place to start.
+
+In the context of the [Comprehensive Antibiotic Resistance Database](https://card.mcmaster.ca/) it is any gene that has a paper showing elevated AMR.
+
+## Types of AMR
+
+Using the language of CARD, the 3 biggest types (although there are more):
+
+- homolog models: genes that confer resistance if they are present (and expressed) such as beta-lactamases which destroy certain antimicrobials (beta-lactams such as penicillin)
+
+- variant models: genes that confer resistance if they have specific mutations such as rRNAs and KatG.
+
+- efflux models: groups of genes that create can actively pump out antimicrobials from the cell (very expression level dependent). 
+
+
+## Actively Maintained AMR databases
+
+The big 3:
+
+- CARD (used by RGI tool to identify AMR genes)
+
+- NCBI AMR catalogue (used by NCBI AMRFinderPlus tool to identify AMR genes)
+
+- ResFinder (used by ResFinder tool to identify AMR genes)
+
