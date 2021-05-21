@@ -17,11 +17,10 @@ Using the language of CARD, the 3 biggest types (although there are more):
 
 ## Actively Maintained AMR databases
 
-The big 3:
+There are many dead/dying and unmaintained AMR databases even ones published relatively recently! Make sure the one you use has been updated in the last couple of months.  The big 3 actively curated and constantly maintained databases are:
 
 - CARD (used by RGI tool to identify AMR genes)
 
 - NCBI AMR catalogue (used by NCBI AMRFinderPlus tool to identify AMR genes)
 
 - ResFinder (used by ResFinder tool to identify AMR genes)
-
