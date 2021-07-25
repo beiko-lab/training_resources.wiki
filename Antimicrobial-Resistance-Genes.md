@@ -4,7 +4,7 @@ What is an AMR gene in an ecological sense? [This review paper](https://doi.org/
 
 In the context of the [Comprehensive Antibiotic Resistance Database](https://card.mcmaster.ca/) it is any gene that has a paper showing elevated AMR.
 
-[https://www.nature.com/articles/s41576-019-0108-4] is an excellent review of the ways sequencing is used to study AMR (and figure 1 is a great summary of the classes of antimicrobials and sources of resistance).
+[This](https://www.nature.com/articles/s41576-019-0108-4) is an excellent review of the ways sequencing is used to study AMR (and figure 1 is a great summary of the classes of antimicrobials and sources of resistance).
 
 
 ## Types of AMR
